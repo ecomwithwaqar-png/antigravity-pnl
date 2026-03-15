@@ -9,7 +9,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@prisma/client": "^7.5.0",
+    "@shopify/app-bridge": "^3.7.11",
+    "@shopify/app-bridge-react": "^4.2.10",
+    "@shopify/polaris": "^13.9.5",
+    "@shopify/shopify-api": "^13.0.0",
+    "axios": "^1.13.6",
+    "bullmq": "^5.71.0",
+    "cookie": "^1.1.1",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.3.1",
+    "ioredis": "^5.10.0",
+    "iron-session": "^8.0.4",
     "next": "16.1.6",
+    "prisma": "^7.5.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
