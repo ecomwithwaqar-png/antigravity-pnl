@@ -1,12 +1,4 @@
 {
-  "framework": "nextjs",
-  "installCommand": "npm install --legacy-peer-deps",
-  "environments": [
-    {
-      "target": ["production", "preview"],
-      "variables": {
-        "NODE_ENV": "production"
-      }
-    }
-  ]
+    "framework": "nextjs",
+    "installCommand": "npm install --legacy-peer-deps"
 }
